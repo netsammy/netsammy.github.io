@@ -12,6 +12,10 @@ facebook.com, 1019945703701998, DIRECT
 # Unity LevelPlay / ironSource Ads (Publisher ID 696375)
 ironsrc.com, 696375, DIRECT
 
+# Liftoff Monetize (Vungle)
+vungle.com, 6ae70c6da315ae46c899c2ad, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae70c6da315ae46c899c2ad, DIRECT, c107d686becd2d77
+
 # ironSource authorized resellers (from docs.unity.com/en-us/grow/programmatic/ironsource-exchange/app-ads-txt, 26 Nov 2026)
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
