@@ -16,6 +16,9 @@ ironsrc.com, 696375, DIRECT
 vungle.com, 6ae70c6da315ae46c899c2ad, DIRECT, c107d686becd2d77
 liftoff.ai, 6ae70c6da315ae46c899c2ad, DIRECT, c107d686becd2d77
 
+# InMobi
+inmobi.com, 3c928f9203514bf7934ee25b270c056a, DIRECT, 83e75a7ae333ca9d
+
 # ironSource authorized resellers (from docs.unity.com/en-us/grow/programmatic/ironsource-exchange/app-ads-txt, 26 Nov 2026)
 media.net, 8CUH2L333, RESELLER
 sharethrough.com, 3817, RESELLER, d53b998a7bd4ecd2
